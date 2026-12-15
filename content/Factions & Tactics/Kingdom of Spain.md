@@ -15,7 +15,7 @@ tags:
 * **Artillery Usage:** 
 
 ## Key Commanders
-* [[Charles Bonaventure de Longueval]]
+* [[Bucquoy]]
 
 ## WDS Game Mechanics & Unit Notes
 * **Typical Unit Quality / Morale:** 

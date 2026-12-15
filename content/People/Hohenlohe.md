@@ -1,7 +1,9 @@
 ---
-title: "Georg Friedrich von Hohenlohe"
+title: "Hohenlohe"
 name: Georg Friedrich von Hohenlohe
 titles: Count of Hohenlohe
+aliases:
+  - Georg Friedrich von Hohenlohe
 allegiance:
   - "[[Anti Imperial]]"
 active_years: 1569 - 1645
@@ -16,6 +18,7 @@ tags:
 ![[Hohenlohe_img.png|250]]
 
 ## Overview & Role in the War
+* **Full Name:** Georg Friedrich von Hohenlohe
 * **Faction / Allegiance:** [[Anti Imperial]], [[Kingdom of Bohemia]]
 * **Political or Military Role:** General and commander of the Estates' forces
 * **Personality & Reputation:** 

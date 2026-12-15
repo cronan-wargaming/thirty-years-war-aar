@@ -15,7 +15,7 @@ tags:
 * **Artillery Usage:** 
 
 ## Key Commanders
-* [[Jindřich Matyáš Thurn]]
+* [[Thurn]]
 
 ## WDS Game Mechanics & Unit Notes
 * **Typical Unit Quality / Morale:** 

@@ -1,7 +1,9 @@
 ---
-title: "Jindřich Matyáš Thurn"
+title: "Thurn"
 name: Jindřich Matyáš Thurn
 titles: Bohemian Nobleman
+aliases:
+  - Jindřich Matyáš Thurn
 allegiance:
   - "[[Holy Roman Empire]]"
   - "[[Kingdom of Bohemia]]"
@@ -17,6 +19,7 @@ tags:
 ![[Thurn_img.png|250]]
 
 ## Overview & Role in the War
+* **Full Name:** Jindřich Matyáš Thurn
 * **Faction / Allegiance:** [[Anti Imperial]], [[Kingdom of Bohemia]], [[Swedish Empire]]
 * **Political or Military Role:** Lieutenant General
 * **Personality & Reputation:** 

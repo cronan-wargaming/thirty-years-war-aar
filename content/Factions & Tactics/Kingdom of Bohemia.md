@@ -15,9 +15,9 @@ tags:
 * **Artillery Usage:** 
 
 ## Key Commanders
-* [[Ernst von Mansfeld]]
-* [[Jindřich Matyáš Thurn]]
-* [[Georg Friedrich von Hohenlohe]]
+* [[Mansfeld]]
+* [[Thurn]]
+* [[Hohenlohe]]
 
 ## WDS Game Mechanics & Unit Notes
 * **Typical Unit Quality / Morale:** 

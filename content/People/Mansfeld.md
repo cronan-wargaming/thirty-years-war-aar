@@ -1,12 +1,13 @@
 ---
-title: "Charles Bonaventure de Longueval"
-name: Charles Bonaventure de Longueval
-titles: 2nd Count of Bucquoy
+title: "Mansfeld"
+name: Ernst von Mansfeld
+titles: 
+aliases:
+  - Ernst von Mansfeld
 allegiance:
-  - "[[Holy Roman Empire]]"
-  - "[[Kingdom of Spain]]"
-active_years: 1571 - 1621
-fate: Killed during the siege of Neuhäusel Fortress
+  - "[[Anti Imperial]]"
+active_years: 1580 - 1626
+fate: Died from Illness
 tags:
   - ThirtyYearsWar
   - Person
@@ -14,20 +15,20 @@ tags:
   - WhiteMountain
   - Sablat
 ---
-![[2nd_Count_Bucquoy_img.png|250]]
+![[Mansfeld_img.png|250]]
 
 ## Overview & Role in the War
-* **Faction / Allegiance:** [[Holy Roman Empire]], [[Kingdom of Spain]]
+* **Full Name:** Ernst von Mansfeld
+* **Faction / Allegiance:** [[Anti Imperial]], [[Kingdom of Bohemia]]
 * **Political or Military Role:** General
 * **Personality & Reputation:** 
 
 ## Tactical & Strategic Style
 * **Preferred Tactics:** 
 * **Strengths & Weaknesses:** 
-* **WDS Game Rating / Notes:**
+* **WDS Game Rating / Notes:** 
 	* Rating: C
-	* Leadership: C
-
+	* Leadership: D
 ## Key Battles & Events
 * [[1619-06-10 Sablat]]
 * White Mountain
